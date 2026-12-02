@@ -154,3 +154,7 @@ The static game is published from the root of `main` through GitHub Pages at `ht
 - Presentation only; no changes to saved progress, events or scoring.
 
 - Mastered words rated non-optimal also have a reddish word-button background, making the same rating visible without horizontal scrolling on phones. Other word buttons retain their turquoise background.
+
+### Dashboard refresh clarity (2026-12-01)
+- Refresh bypasses browser cache, shows a disabled “Refreshing…” button while fetching, and prevents overlapping requests. Failed requests (including a 15-second timeout) show an explicit failure and allow retry.
+- Successful refreshes show separate “Dashboard refreshed” and “Latest saved progress” timestamps. The latter remains the actual campaign-save time, never artificially updated by viewing the dashboard.
